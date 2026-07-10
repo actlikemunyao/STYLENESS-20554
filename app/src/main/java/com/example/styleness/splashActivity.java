@@ -20,7 +20,7 @@ public class splashActivity extends AppCompatActivity {
             Intent intent =
                     new Intent(
                             splashActivity.this,
-                            MainActivity.class);
+                            LoginActivity.class);
 
             startActivity(intent);
             finish();

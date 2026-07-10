@@ -11,6 +11,9 @@ import androidx.fragment.app.Fragment;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
+import com.google.firebase.firestore.FirebaseFirestore;
+import com.google.firebase.firestore.QueryDocumentSnapshot;
+
 import java.util.ArrayList;
 import java.util.List;
 
@@ -25,18 +28,10 @@ public class CategoriesFragment extends Fragment {
         recyclerView.setLayoutManager(new LinearLayoutManager(getContext()));
 
         List<String> categories = new ArrayList<>();
-        categories.add("T-Shirts & Polos");
-        categories.add("Hoodies & Sweatshirts");
-        categories.add("Denim & Jeans");
-        categories.add("Cargo & Casual Trousers");
-        categories.add("Dresses & Skirts");
-        categories.add("Jackets & Coats");
-        categories.add("Sneakers & Athletics");
-        categories.add("Leather Shoes & Boots");
-        categories.add("Watches & Accessories");
-        categories.add("Bags & Backpacks");
-        categories.add("Hats & Caps");
-        categories.add("Jewelry");
+        categories.add("Men's Clothes");
+        categories.add("Women's Clothes");
+        categories.add("Shoes");
+        categories.add("Accessories");
 
         CategoryAdapter adapter = new CategoryAdapter(categories);
         recyclerView.setAdapter(adapter);

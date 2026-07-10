@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "305598938461",
+    "project_id": "stylenest-46598",
+    "storage_bucket": "stylenest-46598.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:305598938461:android:aacee27708bf0cd3b9fcb4",
+        "android_client_info": {
+          "package_name": "com.example.styleness"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3BV5Iqezv0Zp9rVe3XKuVuoGwRnDf4M4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

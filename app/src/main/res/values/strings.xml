@@ -2,6 +2,7 @@
     <string name="app_name">StyleNest thrift</string>
     <string name="tagline">Premium Urban Fashion</string>
     <string name="search_hint">Search for products…</string>
+    <string name="search_messages_hint">Search messages…</string>
     <string name="nav_home">Home</string>
     <string name="nav_categories">Categories</string>
     <string name="nav_messenger">Messenger</string>

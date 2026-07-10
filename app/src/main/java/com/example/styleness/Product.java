@@ -6,6 +6,9 @@ public class Product {
     private double price;
     private String imageUrl;
 
+    // Required no-argument constructor for Firestore
+    public Product() {}
+
     public Product(String name, String category, double price, String imageUrl) {
         this.name = name;
         this.category = category;

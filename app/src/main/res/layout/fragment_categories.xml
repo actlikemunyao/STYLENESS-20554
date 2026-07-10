@@ -4,22 +4,22 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="@color/white">
+    android:background="@color/bg_dark">
 
     <TextView
-        android:layout_width="match_parent"
+        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@string/nav_categories"
-        android:textSize="18sp"
+        android:textSize="24sp"
         android:textStyle="bold"
-        android:padding="16dp"
-        android:background="@color/background_light"
-        android:textColor="@color/black"/>
+        android:layout_margin="16dp"
+        android:textColor="@color/text_main"/>
 
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/recyclerViewCategories"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:padding="8dp"/>
+        android:clipToPadding="false"
+        android:paddingBottom="80dp" />
 
 </LinearLayout>

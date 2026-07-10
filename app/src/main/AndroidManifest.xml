@@ -30,11 +30,27 @@
             android:exported="false"/>
 
         <activity
+            android:name=".LoginActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false"/>
+
+        <activity
             android:name=".ProductDetailActivity"
             android:exported="false"/>
 
         <activity
             android:name=".CheckoutActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".CategoryProductsActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".OrderHistoryActivity"
             android:exported="false"/>
 
     </application>
